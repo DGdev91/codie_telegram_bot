@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#35b0f5"/><stop offset="1" stop-color="#1456d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="230" fill="url(#bg)"/>
+  <g id="mascot">
+    <path fill="#fff" d="M462 350C436 218 540 122 694 158C606 186 566 258 574 350Z"/>
+    <path fill="#fff" d="M236 640L196 884C318 872 424 824 476 748Z"/>
+    <rect x="152" y="306" width="720" height="470" rx="215" fill="#fff"/>
+    <rect x="336" y="440" width="84" height="156" rx="42" fill="#0d2a5e"/>
+    <rect x="604" y="440" width="84" height="156" rx="42" fill="#0d2a5e"/>
+    <path d="M460 622Q512 674 564 622" fill="none" stroke="#0d2a5e" stroke-width="30" stroke-linecap="round"/>
+    <ellipse cx="282" cy="624" rx="52" ry="32" fill="#ff9e8a"/>
+    <ellipse cx="742" cy="624" rx="52" ry="32" fill="#ff9e8a"/>
+  </g>
+</svg>
